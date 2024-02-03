@@ -4,4 +4,4 @@ Practical considerations highlight the importance of choosing the right model fo
 
 
 
-![](file:///Users/raseel/Desktop/Screen%20Shot%201445-07-22%20at%2011.29.18%20PM.png)
+![](Screen Shot 1445-07-22 at 11.29.18 PM)
