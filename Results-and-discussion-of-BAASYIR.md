@@ -3,5 +3,3 @@ In terms of model-specific performance, YOLOv7 Baasyir showcased detection resul
 Practical considerations highlight the importance of choosing the right model for real-time applications based on specific use cases and requirements. YOLOv7 may be suitable for more general indoor object detection tasks, while YOLOv7 Baasyir, with its broader object recognition spectrum and varied confidence levels, proves beneficial for scenarios involving indoor environments, aiming to assist visually impaired individuals with detailed object identification.
 
 
-
-![](Screen Shot 1445-07-22 at 11.29.18 PM)
