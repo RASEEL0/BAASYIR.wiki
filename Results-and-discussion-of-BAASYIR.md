@@ -1,0 +1,7 @@
+The YOLOv7 model, designed for general object detection, exhibited higher confidence scores for specific detected objects, such as Toilet and Bed, in comparison to the YOLOv7 Baasyir model. The YOLOv7 Baasyir model, tailored for indoor objects, demonstrated a broader range of confidence scores for a diverse set of objects, encompassing both high and moderate values
+In terms of model-specific performance, YOLOv7 Baasyir showcased detection results for additional objects like Hair Dryer, Sideboard, Window, and Shoes, indicating a more comprehensive recognition spectrum compared to YOLOv7’s narrower focus. Variations in confidence scores between the models can be attributed to differences in training data, class distribution, and specific optimizations made in YOLOv7 Baasyir to cater to indoor scenarios and assist visually impaired individuals.
+Practical considerations highlight the importance of choosing the right model for real-time applications based on specific use cases and requirements. YOLOv7 may be suitable for more general indoor object detection tasks, while YOLOv7 Baasyir, with its broader object recognition spectrum and varied confidence levels, proves beneficial for scenarios involving indoor environments, aiming to assist visually impaired individuals with detailed object identification.
+
+
+
+![](file:///Users/raseel/Desktop/Screen%20Shot%201445-07-22%20at%2011.29.18%20PM.png)
